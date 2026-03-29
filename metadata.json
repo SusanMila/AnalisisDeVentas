@@ -1,0 +1,5 @@
+{
+  "name": "Analisis de Ventas",
+  "description": "Aplicación premium para el análisis interactivo de datos de ventas con carga de archivos Excel/CSV, KPIs dinámicos y visualizaciones avanzadas.",
+  "requestFramePermissions": []
+}
